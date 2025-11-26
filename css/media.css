@@ -1,0 +1,123 @@
+@media screen and (max-width:640px) {
+    .btn1-nav{
+        flex-direction: column;
+        width: 100%;
+        border: 1px solid gray !important;
+        margin-bottom: 10px !important;
+        margin-left: 5px;
+        border-radius: 20px;
+        -webkit-border-radius: 20px;
+        -moz-border-radius: 20px;
+        -ms-border-radius: 20px;
+        -o-border-radius: 20px;
+    }
+    .btn2-nav{
+        flex-direction: column;
+        width: 100%;
+    }
+    .buton{
+        flex-direction: column;
+    }
+    .menu-drop {
+        position: fixed;
+    width: 1500px;
+    overflow: auto;
+    left: 10%;
+    transform: translateX(-5%);
+    -webkit-transform: translateX(-5%);
+    -moz-transform: translateX(-5%);
+    -ms-transform: translateX(-5%);
+    -o-transform: translateX(-5%);
+}
+    .btn-sec1{
+        margin-top: 10px;
+        text-align: center;
+    }
+    .btn2-sec1{
+        text-align: center;
+    }
+    .section1{
+        padding: 0 !important;
+    }
+    .section1 article{
+        padding: 0 !important;
+    }
+    .header{
+        font-size: 35px;
+        text-align: start;
+        line-height: 40px;
+        margin-bottom: 10px;
+    }
+    .section2 h1 ,.section5 h1{
+        font-size: 28px;
+    }
+    .section5 h1 .two{
+        display: block;
+    }
+    .section5 p{
+        font-size: 16px;
+    }
+    .card-cliend .top{
+        text-align: start;
+        flex-direction: column;
+    }
+    .card-cliend .top .right{
+        width: 100%;
+    }
+    .card-cliend .top .left{
+        align-items: flex-start;
+    }
+    .left{
+        margin-top: 10px !important;
+    }
+    .titles-cliend{
+        text-align: center;
+        flex-direction: column !important;
+        margin-bottom: 5px;
+    }
+    .titles{
+        flex-direction: column !important;
+        margin-bottom: 5px;
+    }
+    .num{
+        display: none;
+    }
+    .accordion-button{
+        font-size: .875rem !important;
+    }
+    .inner-form h3{
+        font-size: 20px;
+    }
+    .form-check-input{
+        width: 15px;
+        height: 15px;
+    }
+    .form-check{
+        font-size: 14px;
+    }
+    .my-btn-form{
+        font-size: 14px !important;
+    }
+    .all{
+        flex-direction: column;
+    }
+    .social{
+        display: flex;
+        justify-content: flex-start !important;
+    }
+}
+@media screen and (min-width:640px) and (max-width:768px) {
+.social{
+        display: flex;
+        justify-content: flex-start !important;
+    }
+}
+@media screen and (min-width:768px) and (max-width:1024px) {
+.social{
+        display: flex;
+        justify-content: flex-start !important;
+    }
+}
+@media screen and (min-width:1024px) and (max-width:1280px) {
+    
+}
